@@ -1,0 +1,14 @@
+{
+  "data_preprocess": {
+    "data_dir": "C:/Users/user/Desktop/BreastCancer_WeaklySupervised/dataset/BUS-UCLM Breast ultrasound lesion segmentation dataset/BUS-UCLM Breast ultrasound lesion segmentation dataset/BUS-UCLM/",
+    "info_path": "C:/Users/user/Desktop/BreastCancer_WeaklySupervised/dataset/BUS-UCLM Breast ultrasound lesion segmentation dataset/BUS-UCLM Breast ultrasound lesion segmentation dataset/BUS-UCLM/INFO.csv",
+    "output_dir": "C:/Users/user/Desktop/BreastCancer_WeaklySupervised/dataset/",
+
+    "train_ratio": 0.7,
+    "val_ratio": 0.15,
+    "test_ratio": 0.15,
+
+    "manifest_name": "manifest.csv",
+    "random_seed": 42
+  }
+}
